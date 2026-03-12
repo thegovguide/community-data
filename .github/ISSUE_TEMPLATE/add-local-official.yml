@@ -1,0 +1,78 @@
+name: Add Local Official
+description: Add a local government official (mayor, city council, county commissioner, school board, etc.)
+title: "[Official] "
+labels: ["data:official", "status:pending"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction
+      description: The government body this official serves (e.g., "City of Portland, OR" or "Cook County, IL")
+      placeholder: City of Portland, OR
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Official's Full Name
+      placeholder: Jane Smith
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title / Position
+      placeholder: Mayor
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Government Level
+      options:
+        - City / Municipality
+        - County
+        - Township
+        - School District
+        - Special District
+        - State
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: party
+    attributes:
+      label: Party Affiliation (if known)
+      placeholder: Democrat / Republican / Independent / Nonpartisan
+  - type: input
+    id: term_start
+    attributes:
+      label: Term Start Date
+      placeholder: "2024-01-01"
+  - type: input
+    id: term_end
+    attributes:
+      label: Term End Date
+      placeholder: "2028-12-31"
+  - type: input
+    id: contact
+    attributes:
+      label: Official Contact Info
+      description: Official government email or phone (not personal)
+      placeholder: mayor@cityofportland.gov
+  - type: input
+    id: photo_url
+    attributes:
+      label: Photo URL
+      description: URL to an official government portrait or CC-licensed image
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Link to a government website or news article confirming this information
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes

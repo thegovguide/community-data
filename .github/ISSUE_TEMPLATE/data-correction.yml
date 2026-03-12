@@ -1,0 +1,43 @@
+name: Data Correction
+description: Report incorrect data about an official, jurisdiction, or entity
+title: "[Correction] "
+labels: ["data:correction", "status:pending"]
+body:
+  - type: input
+    id: entity
+    attributes:
+      label: What needs correcting?
+      description: Name of the official, jurisdiction, or entity with incorrect data
+      placeholder: Jane Smith, Mayor of Portland
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Which field is wrong?
+      placeholder: Party affiliation / Term end date / Name spelling / etc.
+    validations:
+      required: true
+  - type: input
+    id: current_value
+    attributes:
+      label: Current (incorrect) value
+    validations:
+      required: true
+  - type: input
+    id: correct_value
+    attributes:
+      label: Correct value
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Link confirming the correct information
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context

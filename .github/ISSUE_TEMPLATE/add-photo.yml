@@ -1,0 +1,52 @@
+name: Add Photo
+description: Add an official portrait photo for a government official or judge
+title: "[Photo] "
+labels: ["data:photo", "status:pending"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Official's Full Name
+      placeholder: Jane Smith
+    validations:
+      required: true
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction / Court
+      placeholder: City of Portland, OR / U.S. District Court for the District of Oregon
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title / Position
+      placeholder: Mayor / U.S. District Judge
+    validations:
+      required: true
+  - type: input
+    id: photo_url
+    attributes:
+      label: Photo URL
+      description: Direct URL to the image. Must be from an official government source or CC-licensed.
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: Image License
+      options:
+        - Public Domain (US Government work)
+        - CC0
+        - CC-BY
+        - CC-BY-SA
+        - Unknown / Other
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source Page URL
+      description: The webpage where this photo was found
+    validations:
+      required: true
